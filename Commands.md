@@ -28,4 +28,4 @@
 
 `vagrant plugin <arg>`: commands associated with Vagrant plugins
 
-`vagrant provision`: tests the configured provision lines in the Vagrantfile
+`vagrant provision`: tests the provision lines in the Vagrantfile on a running VM
