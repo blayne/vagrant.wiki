@@ -13,3 +13,5 @@
 `vagrant login`: login to Hashicorp
 
 `vagrant share`: share the Vagrant setup to Hashicorp
+
+`vagrant connect`:
