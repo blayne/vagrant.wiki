@@ -1,3 +1,5 @@
+`vagrant list-commands`: shows all Vagrant commands
+
 `vagrant init <box>`: initializes a Vagrantfile for a box
 
 `vagrant box <command>`: commands associated with manipulating Vagrant boxes
@@ -29,3 +31,5 @@
 `vagrant plugin <arg>`: commands associated with Vagrant plugins
 
 `vagrant provision`: tests the provision lines in the Vagrantfile on a running VM
+
+`vagrant status`: shows the status of the currently running VM
