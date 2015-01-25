@@ -1,5 +1,7 @@
 `vagrant list-commands`: shows all Vagrant commands
 
+`vagrant <command> -h`: obtain help on any subcommand
+
 `vagrant init <box>`: initializes a Vagrantfile for a box
 
 `vagrant box <command>`: commands associated with manipulating Vagrant boxes
