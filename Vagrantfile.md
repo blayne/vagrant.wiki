@@ -1,0 +1,1 @@
+A Vagrant file is similar to a Docker file in that it defines the machine that will be created when a `vagrant up` is issued.
