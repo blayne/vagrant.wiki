@@ -27,3 +27,5 @@
 `vagrant package`: packages a currently running VirtualBox environment into a reusable box
 
 `vagrant plugin <arg>`: commands associated with Vagrant plugins
+
+`vagrant provision`: tests the configured provision lines in the Vagrantfile
