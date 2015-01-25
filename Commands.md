@@ -1,5 +1,7 @@
 `vagrant init <box>`: initializes a Vagrantfile for a box
 
+`vagrant box <command>`: commands associated with manipulating Vagrant boxes
+
 `vagrant box add <box_name> <url>`: adds a Vagrant 'box' (machine image) to the system Vagrant setup  (Eg. `vagrant box add hashicorp/precise32 http://files.vagrantup.com/precise32.box`). After doing so, you must still modify the Vagrantfile `config.vm.box` to include this box. If the add command is not performed, but the box is added to `config.vm.box`, the box will be downloaded automatically.
 
 `vagrant up`: using the Vagrantfile in the current directory, bring the image up
