@@ -12,6 +12,6 @@
 
 `vagrant login`: login to Hashicorp
 
-`vagrant share`: share the Vagrant setup to Hashicorp
+`vagrant share`: share the Vagrant setup to Hashicorp. To end the share press `CTRL+C`.
 
 `vagrant connect`:
