@@ -1,0 +1,1 @@
+Boxes are Vagrant machine images. A list repository can be found at https://atlas.hashicorp.com/boxes/search.
