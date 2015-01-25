@@ -1,0 +1,1 @@
+The `/vagrant` folder in the Vagrant VM is the same folder as the one on the host machine from which the VM was run.
