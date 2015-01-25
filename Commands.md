@@ -20,4 +20,4 @@
 
 `vagrant share`: share the Vagrant setup to Hashicorp. To end the share press `CTRL+C`.
 
-`vagrant connect`:
+`vagrant connect`: connects to a shared Vagrant instance
