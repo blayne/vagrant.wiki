@@ -9,3 +9,7 @@
 `vagrant destroy`: destroy the vagrant image
 
 `vagrant reload`: reloads the Vagrant box. `--provision` may be used to execute the provision line in the Vagrantfile.
+
+`vagrant login`: login to Hashicorp
+
+`vagrant share`: share the Vagrant setup to Hashicorp
