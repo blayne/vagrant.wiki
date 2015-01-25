@@ -21,3 +21,9 @@
 `vagrant share`: share the Vagrant setup to Hashicorp. To end the share press `CTRL+C`.
 
 `vagrant connect`: connects to a shared Vagrant instance
+
+`vagrant global-status`: lists the state of Vagrant VMs running under the current user
+
+`vagrant package`: packages a currently running VirtualBox environment into a reusable box
+
+`vagrant plugin <arg>`: commands associated with Vagrant plugins
