@@ -6,6 +6,10 @@
 
 `vagrant ssh`: ssh into the cwd vagrant image
 
+`vagrant suspend`: suspends the VM, writing HDD and RAM to disk
+
+`vagrant halt`: shuts the VM down
+
 `vagrant destroy`: destroy the vagrant image
 
 `vagrant reload`: reloads the Vagrant box. `--provision` may be used to execute the provision line in the Vagrantfile.
