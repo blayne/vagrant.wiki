@@ -7,7 +7,7 @@ Eg. `vagrant up --provider=vmware_fusion`
 To use Digital Ocean as a provider:  
 https://github.com/smdahlen/vagrant-digitalocean
 
-'''Useful Vagrantfile attributes for DigitalOcean'''
+***Useful Vagrantfile attributes for DigitalOcean***
 ```
     provider.ssh_key_name = 'blayne'
     override.ssh.username = 'blayne'
